@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Physiotherapy System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>AI Physiotherapy System</h1>
+
+  <div class="container">
+    <div class="coach">
+      <video id="coachVideo" src="./videos/usama.mp4" autoplay loop muted playsinline></video>
+      <p>Coach Video</p>
+    </div>
+
+    <div class="user">
+      <video id="userVideo" autoplay playsinline></video>
+      <canvas id="overlay"></canvas>
+      <p>User Camera</p>
+    </div>
+  </div>
+
+  <div id="feedback"></div>
+
+  <!-- MediaPipe -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose@0.5/pose.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
